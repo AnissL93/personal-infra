@@ -36,6 +36,7 @@ M   desktop/mac/bin/swallow                   ~/.local/bin/swallow
 M   desktop/mac/bin/term                      ~/.local/bin/term
 M   desktop/mac/bin/set-font                  ~/.local/bin/set-en-font
 M   desktop/mac/bin/set-font                  ~/.local/bin/set-cjk-font
+M   desktop/mac/bin/restart-emacs             ~/.local/bin/restart-emacs
 M   desktop/mac/gnupg/gpg-agent.conf          ~/.gnupg/gpg-agent.conf
 
 # keyboard: Karabiner rules generated from keymap/linux/keyd.conf (enable them in Karabiner)
